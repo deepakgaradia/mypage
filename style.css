@@ -1,0 +1,18 @@
+ul{
+    color: brown;
+    display: flex;
+    list-style-type: none;
+    margin: 5px;
+}
+li{
+    margin: 20px;
+    padding: 5px 25px;
+    border: 1px solid green;
+    border-radius: 5px;
+    background-color: green;
+}
+p{
+    color: red;
+    font-size: 400px;
+    font-family: 'Times New Roman', Times, serif;
+}
